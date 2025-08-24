@@ -1,0 +1,17 @@
+```python
+import random
+
+questions = ["What is the capital of France?", "Who painted the Mona Lisa?", "What is the largest mammal in the world?"]
+answers = ["Paris", "Leonardo da Vinci", "Blue whale"]
+
+random_question = random.choice(questions)
+index = questions.index(random_question)
+print("Question:", random_question)
+
+user_answer = input("Your answer: ")
+
+if user_answer.lower() == answers[index].lower():
+    print("Correct!")
+else:
+    print("Incorrect. The answer is:", answers[index])
+```
